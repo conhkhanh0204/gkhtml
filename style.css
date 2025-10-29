@@ -1,0 +1,51 @@
+#tag1 {
+    text-align: center;
+
+    background-color:blueviolet;
+    height: auto;
+    width: 280px;
+    margin: auto;
+    border-radius: 20px;
+
+    color: white;
+}
+
+
+.h {
+    background-color: antiquewhite;
+    width: 125px;
+    border-radius: 20px;
+ 
+  
+}
+#tag3 {
+    background-color: aqua;
+    width: 80px;
+}
+
+#form {
+    outline: auto;
+
+}
+.name {
+      background-color: rgb(169, 194, 147);
+      border: 20px;
+}
+.head {
+    background-color: aqua;
+    outline: auto;
+}
+.data {
+    outline: auto;
+    background-color: yellow;
+}
+#table {
+   outline: auto;
+   
+}
+th {
+    outline: auto;
+}
+td {
+    outline: auto;
+}
